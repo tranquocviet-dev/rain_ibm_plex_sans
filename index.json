@@ -1,0 +1,25 @@
+{
+  "spec": 1,
+  "name": "Aporetic Sans",
+  "previewText": "The quick brown fox jumps over the lazy dog.",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf",
+    "ggsans-BoldItalic": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalbolditalic.ttf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf",
+    "ggsans-ExtraBoldItalic": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalbolditalic.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalregularupright.ttf",
+    "ggsans-MediumItalic": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalregularitalic.ttf",
+    "ggsans-Normal": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalregularupright.ttf",
+    "ggsans-NormalItalic": "https://raw.githubusercontent.com/protesilaos/rainSourceSans3/main/SourceSans3-Italic.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf",
+    "ggsans-SemiboldItalic": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalbolditalic.ttf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf",
+    "NotoSans-ExtraBold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalregularupright.ttf",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalregularupright.ttf",
+    "NotoSans-NormalItalic": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalregularitalic.ttf",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf",
+    "SourceCodePro-Semibold": "https://raw.githubusercontent.com/protesilaos/aporetic/main/aporetic-sans-mono/TTF/aporetic-sans-mono-normalboldupright.ttf"
+  }
+}
